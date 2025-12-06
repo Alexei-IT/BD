@@ -1,0 +1,134 @@
+.transactions-management {
+  padding: 0;
+}
+
+.filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  padding: 16px;
+  background: #f8f9fa;
+  border-radius: 6px;
+  border: 1px solid #e1e8ed;
+}
+
+.filters select,
+.filters input {
+  padding: 9px 12px;
+  border: 1px solid #d1d9e0;
+  border-radius: 6px;
+  font-size: 14px;
+  background: #fff;
+  transition: all 0.2s ease;
+  min-width: 180px;
+}
+
+.filters select:focus,
+.filters input:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+}
+
+.transactions-table {
+  overflow-x: auto;
+  background: #ffffff;
+  border-radius: 6px;
+  border: 1px solid #e1e8ed;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.transactions-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.transactions-table th,
+.transactions-table td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid #e1e8ed;
+  font-size: 14px;
+}
+
+.transactions-table th {
+  background: #f8f9fa;
+  font-weight: 600;
+  color: #2c3e50;
+  position: sticky;
+  top: 0;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.transactions-table tr:hover {
+  background: #f8f9fa;
+}
+
+.transactions-table tr:last-child td {
+  border-bottom: none;
+}
+
+.operation-type {
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.amount-positive {
+  color: #27ae60;
+  font-weight: 600;
+}
+
+.amount-negative {
+  color: #e74c3c;
+  font-weight: 600;
+}
+
+.load-more-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+  padding: 20px;
+}
+
+.load-more-container button {
+  padding: 11px 28px;
+  font-size: 15px;
+  font-weight: 500;
+  min-width: 240px;
+  border-radius: 6px;
+}
+
+.load-more-container button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.transactions-info {
+  text-align: center;
+  padding: 14px 16px;
+  background: #ecf0f1;
+  border-radius: 6px;
+  margin-top: 16px;
+  color: #34495e;
+  font-size: 14px;
+  border-left: 3px solid #3498db;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: #7f8c8d;
+}
+
+.empty-state p {
+  font-size: 16px;
+  margin-bottom: 12px;
+  color: #95a5a6;
+}
+
